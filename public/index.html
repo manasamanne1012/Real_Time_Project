@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <title>CanvasHub | The Future of Collaboration</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;700&display=swap"
+        rel="stylesheet">
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/modal.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        if (localStorage.getItem('token')) {
+            // Optional: Auto-redirect or show 'Go to Dashboard'
+            // window.location.href = 'dashboard.html'; 
+        }
+    </script>
+</head>
+
+<body>
+    <div class="container">
+        <header class="animate-fade-in" style="animation-delay: 0.1s;">
+            <div class="logo">
+                <i class="fa-solid fa-shapes" style="color: #ffffff;"></i>
+                CanvasHub
+            </div>
+            <nav>
+                <a href="login.html" class="btn btn-outline" style="margin-right: 12px; border: none;">Log In</a>
+                <a href="signup.html" class="btn btn-primary">Sign Up Free</a>
+            </nav>
+        </header>
+
+        <main class="hero">
+            <div class="hero-content animate-fade-in" style="animation-delay: 0.2s;">
+                <div
+                    style="display: inline-block; padding: 6px 12px; background: #1a1a1a; border: 1px solid #3a3a3a; border-radius: 20px; color: #bdbdbd; font-size: 0.85rem; font-weight: 600; margin-bottom: 24px;">
+                    Real-time Collaboration
+                </div>
+                <h1>Idea to Reality,<br>in Real-Time.</h1>
+                <p>
+                    The fastest way to brainstorm, plan, and execute with your team.
+                    An infinite canvas that keeps everyone in sync - no matter where they are.
+                </p>
+                <div class="hero-cta">
+                    <a href="signup.html" class="btn btn-primary" style="padding: 12px 32px; font-size: 1.1rem;">
+                        Start Whiteboarding <i class="fa-solid fa-arrow-right" style="margin-left: 8px;"></i>
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-visual animate-fade-in" style="animation-delay: 0.4s;">
+                <div class="preview-card">
+                    <p style="opacity: 0.6; letter-spacing: 2px; font-size: 0.8rem; text-transform: uppercase;">
+                        Infinite Canvas</p>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/modal.js"></script>
+</body>
+
+</html>

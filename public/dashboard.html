@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <title>Dashboard | CanvasHub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/modal.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fa-solid fa-shapes" style="color: #ffffff;"></i>
+                CanvasHub
+            </div>
+            <div style="display: flex; align-items: center; gap: 24px;">
+                <span id="user-display" style="font-weight: 500; color: #ffffff; letter-spacing: -0.01em;">User</span>
+                <button onclick="logout()" class="btn btn-outline"
+                    style="padding: 8px 16px; font-size: 0.85rem; border: 1px solid #3a3a3a; background: transparent; color: #bdbdbd; opacity: 0.8;">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                </button>
+            </div>
+        </header>
+
+        <main>
+            <div class="dashboard-header animate-fade-in">
+                <div>
+                    <h2 style="font-size: 1.8rem; margin-bottom: 4px;">Your Boards</h2>
+                </div>
+                <button onclick="createNewBoard()" class="btn btn-primary">
+                    <i class="fa-solid fa-plus"></i> New Board
+                </button>
+            </div>
+
+            <div id="boards-grid" class="boards-grid animate-fade-in" style="animation-delay: 0.1s;">
+                <!-- Boards will be injected here via dashboard.js -->
+            </div>
+        </main>
+    </div>
+
+    <script src="js/modal.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script>
+        // Update user display
+        const userData = JSON.parse(localStorage.getItem('user'));
+        if (userData && userData.username) {
+            document.getElementById('user-display').innerText = userData.username;
+        }
+
+        function logout() {
+            localStorage.removeItem('token');
+            localStorage.removeItem('user');
+            window.location.href = 'index.html';
+        }
+    </script>
+</body>
+
+</html>
